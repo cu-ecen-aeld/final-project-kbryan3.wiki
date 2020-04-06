@@ -2,8 +2,8 @@
 |Target Milestone |	Status | 	Owner | 	Issue Link |
 |-----------------|------------|--------------|--------------------|
 |Sprint 1 | 	:x: |	Kyle | 	[Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/1) |
-|Sprint 1 |	:x: |	Kyle | 	[Get I2C working on Raspberry Pi](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/2 |
-|Sprint 2 |	:x: | 	Kyle | 	[GPIO driver implementation]https://github.com/cu-ecen-5013/final-project-kbryan3/issues/3)  |
+|Sprint 1 |	:x: |	Kyle | 	[Get I2C working on Raspberry Pi](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/2) |
+|Sprint 2 |	:x: | 	Kyle | 	[GPIO driver implementation](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/3)  |
 |Sprint 2 | 	:x: |	Kyle |	[Initial OverTemp application development](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/4) |
 |Sprint 3 | 	:x: | 	Kyle | 	[Complete Application development](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/5) |
 |Sprint 3 | 	:x: | 	Kyle | 	[Testing Project](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/6) |
