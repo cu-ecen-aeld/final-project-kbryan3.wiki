@@ -26,7 +26,7 @@ I did a bit banging I2C driver in PES last semester which I may leverage as a la
 
 Buildroot or Yocto Repository will be hosted at https://github.com/cu-ecen-5013/assignment-4-buildroot-kbryan3
 
-OverTemp Application code will be hosted in in a repository at [TBD]
+OverTemp Application code will be hosted in in a repository at https://github.com/cu-ecen-5013/final-project-kbryan3
 
 
 # **Schedule**
