@@ -1,4 +1,9 @@
+# **Overview**
+## Background
 The proposed project is to help current Engineers quickly adapt their lab stations to be able to work from home.  Most people can remote into their lab computers from home and control the hardware, but one major issue is that many power supplies used are older and cannot be controlled remotely.  There is potential for expensive hardware to overheat, and so an engineer must come into the office/lab to turn on the hardware when they arrive and turn it off before they leave, while keeping an eye on it for most of the day.  A simple solution would be to have in inline relay between the hardware and the power supply as well as a temperature sensor that can be attached to the cpu(or other hot component) of the target hardware.  The relay can then be tripped if the temperature goes above a certain value and the hardware will be shut off.  The relay would then untrip once the temperature cools off.  This should be a cheaper and quicker solution than purchasing a new power supply that can be controlled remotely.  This design will also be unaffected by any network outages because it only relies on temperature of the hardware and controlling  a relay.  A stretch goal could be also remotely controlling the relay.
+
+## Design
+
 
 # **Target Build System**
 
