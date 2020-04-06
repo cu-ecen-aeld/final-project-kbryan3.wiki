@@ -7,3 +7,4 @@
 |Sprint 2 | 	:x: |	Kyle |	[Initial OverTemp application development](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/4) |
 |Sprint 3 | 	:x: | 	Kyle | 	[Complete Application development](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/5) |
 |Sprint 3 | 	:x: | 	Kyle | 	[Testing Project](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/6) |
+|Sprint 3 | 	:x: | 	Kyle | 	[Add and Test Ethernet](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/7) |
