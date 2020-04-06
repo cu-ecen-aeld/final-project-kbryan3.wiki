@@ -24,9 +24,9 @@ I did a bit banging I2C driver in PES last semester which I may leverage as a la
 
 # **Source Code Organization**
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot or Yocto Repository will be hosted at https://github.com/cu-ecen-5013/assignment-4-buildroot-kbryan3
 
-ApplicationX code will be hosted in in a repository at [TBD]
+OverTemp Application code will be hosted in in a repository at [TBD]
 
 
 # **Schedule**
