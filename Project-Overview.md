@@ -8,7 +8,7 @@ Project will be done in Buildroot
 
 The hardware platform is a raspberry pi 3 B+, which I have procured on my own.
 
-# **Open Source Projects Used**
+**# Open Source Projects Used**
 
 I intend to use the information from the Raspberry Pi Hints github to enable the I2C driver(assuming that is the temperature sensor I can procure.  Shipping is not great for a lot of items at the moment) and then the GPIO driver to drive the relay has been implemented as shown in https://www.theseus.fi/bitstream/handle/10024/74679/Nguyen_Vu.pdf. 
 
