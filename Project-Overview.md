@@ -29,4 +29,5 @@ Buildroot or Yocto Repository will be hosted at [TBD]
 ApplicationX code will be hosted in in a repository at [TBD]
 
 
-TBD: Include link to shared schedule wiki page below.
+# **Schedule**
+https://github.com/cu-ecen-5013/final-project-kbryan3/wiki/Schedule
