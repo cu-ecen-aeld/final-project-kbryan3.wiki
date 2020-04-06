@@ -3,6 +3,13 @@
 The proposed project is to help current Engineers quickly adapt their lab stations to be able to work from home.  Most people can remote into their lab computers from home and control the hardware, but one major issue is that many power supplies used are older and cannot be controlled remotely.  There is potential for expensive hardware to overheat, and so an engineer must come into the office/lab to turn on the hardware when they arrive and turn it off before they leave, while keeping an eye on it for most of the day.  A simple solution would be to have in inline relay between the hardware and the power supply as well as a temperature sensor that can be attached to the cpu(or other hot component) of the target hardware.  The relay can then be tripped if the temperature goes above a certain value and the hardware will be shut off.  The relay would then untrip once the temperature cools off.  This should be a cheaper and quicker solution than purchasing a new power supply that can be controlled remotely.  This design will also be unaffected by any network outages because it only relies on temperature of the hardware and controlling  a relay.  A stretch goal could be also remotely controlling the relay.
 
 ## Design
+[Block Diagram] (https://user-images.githubusercontent.com/55244089/78522109-3e2c9700-779a-11ea-88aa-43cc0daeea00.png)
+
+The design will consist of 2 hardware drivers(GPIO and I2C) that control a relay and a temperature sensor respectively.
+The hardware platform will be a raspberry pi 3 B+ leveraging the Buildroot build system.
+The controlling application(OverTemp) will keep track of the temperature and turn the relay on/off depending on the temperature value.  
+
+Stretch goal will be relay control via ethernet.
 
 
 
