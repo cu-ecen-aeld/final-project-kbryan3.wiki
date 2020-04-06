@@ -1,1 +1,32 @@
-a
+The proposed project is to help current Engineers quickly adapt their lab stations to be able to work from home.  Most people can remote into their lab computers from home and control the hardware, but one major issue is that many power supplies used are older and cannot be controlled remotely.  There is potential for expensive hardware to overheat, and so an engineer must come into the office/lab to turn on the hardware when they arrive and turn it off before they leave, while keeping an eye on it for most of the day.  A simple solution would be to have in inline relay between the hardware and the power supply as well as a temperature sensor that can be attached to the cpu(or other hot component) of the target hardware.  The relay can then be tripped if the temperature goes above a certain value and the hardware will be shut off.  The relay would then untrip once the temperature cools off.  This should be a cheaper and quicker solution than purchasing a new power supply that can be controlled remotely.  This design will also be unaffected by any network outages because it only relies on temperature of the hardware and controlling  a relay.  A stretch goal could be also remotely controlling the relay.
+
+**# Target Build System**
+
+Project will be done in Buildroot
+
+**# Hardware Platform**
+
+The hardware platform is a raspberry pi 3 B+, which I have procured on my own.
+
+# **Open Source Projects Used**
+
+I intend to use the information from the Raspberry Pi Hints github to enable the I2C driver(assuming that is the temperature sensor I can procure.  Shipping is not great for a lot of items at the moment) and then the GPIO driver to drive the relay has been implemented as shown in https://www.theseus.fi/bitstream/handle/10024/74679/Nguyen_Vu.pdf. 
+
+**# Previously Discussed Content**
+
+The previously used content will mainly be threading(a thread for the temperature sensor and a thread for the relay control) as well as the creation of a kernel insertable driver module.
+# **New Content**
+
+I plan to cover external signal drivers.
+**# Shared Material**
+
+I did a bit banging I2C driver in PES last semester which I may leverage as a last resort.
+
+# **Source Code Organization**
+
+Buildroot or Yocto Repository will be hosted at [TBD]
+
+ApplicationX code will be hosted in in a repository at [TBD]
+
+
+TBD: Include link to shared schedule wiki page below.
