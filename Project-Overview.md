@@ -28,7 +28,7 @@ The hardware platform is a raspberry pi 3 B+, which I have procured on my own.
 
 # **Open Source Projects Used**
 
-Used WiringPi utility to control the I2C temp sensor and GPIO relay.
+Used WiringPi utility to control the I2C temp sensor and GPIO relay. 
 
 # **Previously Discussed Content**
 
