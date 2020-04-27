@@ -9,7 +9,9 @@ The design will consist of 2 hardware drivers(GPIO and I2C) that control a relay
 The hardware platform will be a raspberry pi 3 B+ leveraging the Buildroot build system.
 The controlling application(OverTemp) will keep track of the temperature and turn the relay on/off depending on the temperature value.  
 
-Stretch goal will be relay control via ethernet.
+There is also a settling temperature settling temperature that tells the app when the device is safe to turn back on.
+
+The app is started in the terminal with overtempApp "max_temp" "settling temp" [optional 'd' for daemon]
 
 
 
@@ -23,21 +25,19 @@ The hardware platform is a raspberry pi 3 B+, which I have procured on my own.
 
 # **Open Source Projects Used**
 
-I intend to use the information from the Raspberry Pi Hints github to enable the I2C driver(assuming that is the temperature sensor I can procure.  Shipping is not great for a lot of items at the moment) and then the GPIO driver to drive the relay has been implemented as shown in https://www.theseus.fi/bitstream/handle/10024/74679/Nguyen_Vu.pdf. 
+Used WiringPi utility to control the I2C temp sensor and GPIO relay.
 
 # **Previously Discussed Content**
 
-The previously used content will mainly be threading(a thread for the temperature sensor and a thread for the relay control) as well as the creation of a kernel insertable driver module.
+The previously used content will mainly be threading(a thread for the temperature sensor and a thread for the relay control), buildroot setup, writing to a file and daemon
 # **New Content**
-
-I plan to cover external signal drivers.
+New content is writing and reading from external signals, I2C and GPIO.
 # **Shared Material**
-
-I did a bit banging I2C driver in PES last semester which I may leverage as a last resort.
+Leveraged daemon code from previous assignment
 
 # **Source Code Organization**
 
-Buildroot or Yocto Repository will be hosted at https://github.com/cu-ecen-5013/assignment-4-buildroot-kbryan3
+Buildroot Repository will be hosted at https://github.com/cu-ecen-5013/assignment-4-buildroot-kbryan3
 
 OverTemp Application code will be hosted in an application subfolder in repository at https://github.com/cu-ecen-5013/assignment-3-manual-kernel-and-root-filesystem-build-kbryan3
 # **Schedule**
