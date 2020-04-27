@@ -9,6 +9,7 @@ Video Outline
 The video demonstrates:
 
 
+* Overview of the What and Why
 * The connections for the Over Temperature System
 * How to connect the relay to a power supply
 * How to run the overTemp application
