@@ -13,6 +13,9 @@ There is also a settling temperature settling temperature that tells the app whe
 
 The app is started in the terminal with overtempApp "max_temp" "settling temp" [optional 'd' for daemon]
 
+FUTURE WORK:
+Add the ability to remotely control the relay if the user wants to(still can run completely independent of a user). This would be done via ethernet.
+
 
 
 # **Target Build System**
