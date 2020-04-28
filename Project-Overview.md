@@ -11,7 +11,10 @@ The controlling application(OverTemp) will keep track of the temperature and tur
 
 There is also a settling temperature settling temperature that tells the app when the device is safe to turn back on.
 
-The app is started in the terminal with overtempApp "max_temp" "settling temp" [optional 'd' for daemon]
+The app is started in the terminal with overtempApp "max_temp" "settling temp" [optional 'd' for daemon]'
+
+A video of the application can be found in the following wiki page:
+[Final Project Video](https://github.com/cu-ecen-5013/final-project-kbryan3/wiki/Kyle's-Final-Project-Video)
 
 # **Future Work**
 Add the ability to remotely control the relay if the user wants to(still can run completely independent of a user). This would be done via ethernet. [Ethernet Ticket](https://github.com/cu-ecen-5013/final-project-kbryan3/issues/7)
